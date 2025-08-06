@@ -8,7 +8,7 @@ import org.openqa.selenium.support.PageFactory;
 public class Bill_payment {
 	
 	WebDriver driver;
-	@FindBy(xpath = "//p[@class='iconCard__title']")WebElement recharge;
+	@FindBy(xpath = "//p[@class='iconCard__title']")WebElement recharges;
 	@FindBy(xpath = "//input[@type='tel']")WebElement number;
 	@FindBy(xpath = "//input[@name='operator']")WebElement operater;
 	@FindBy(xpath = "//input[@name='circle']")WebElement circle;
@@ -21,7 +21,7 @@ public class Bill_payment {
 	
 	public void num() 
 	{
-		recharge.click();
+		recharges.click();
 		
 	}
 	
