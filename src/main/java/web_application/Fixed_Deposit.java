@@ -25,7 +25,7 @@ public Fixed_Deposit(WebDriver driver) {
 }
 public void mobileno() 
 {
-	mobnum.sendKeys("1234");	
+	mobnum.sendKeys("12348777");	
 }
 public void pin() 
 {
